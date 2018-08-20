@@ -1,4 +1,4 @@
-# Git 환경 설정
+## Git 환경 설정
 1. [Git](https://git-scm.com/downloads) 에서 OS에 맞는 Git 다운로드 및 설치
 2. 작업할 디렉토리에서 우클릭>Git Bash 실행
 3. Git에 작업할 이메일/이름 입력
@@ -7,7 +7,13 @@
 4. Git 로컬로 Clone 해오기 
    $ git clone https://github.com/bsodam/project-write.git
 
-# Git 스터디 참고자료
+## Git에 소스코드 merge하기
+1. Clone해온 master 브랜치에서 브랜치 새로 생성
+2. 새로 생성한 브랜치에서 소스코드 추가/수정
+3. Git bash로 소스코드 commit 및 push
+4. Pull request를 통해 새로운 브랜치 master로 통합
+
+## Git 스터디 참고자료
 * [초심자를 위한 깃 튜토리얼](https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/)
 * [깃(?)똥차게 좋은 GIT 기초](http://slowalk.tistory.com/2470)
 * [Github 사용법](https://github.com/tadkim/infra/wiki/GitHub-::-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9%EB%B2%95-1)
